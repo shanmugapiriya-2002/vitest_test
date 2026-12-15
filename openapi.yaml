@@ -1,0 +1,52 @@
+openapi: 3.0.3
+
+info:
+  title: Login API
+  description: Mock Login API for Next.js frontend
+  version: 1.0.0
+
+servers:
+  - url: http://localhost:4010
+    description: Local Mock Server
+
+paths:
+  /api/login:
+    post:
+      summary: User Login
+      description: Authenticate user with email and password
+
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - email
+                - password
+              properties:
+                email:
+                  type: string
+                  format: email
+                  example: test@example.com
+                password:
+                  type: string
+                  example: "123456"
+
+      responses:
+        "200":
+          description: Login successful
+          content:
+            application/json:
+              example:
+                success: true
+                message: Login successful
+                token: mock-token-123
+
+        "401":
+          description: Invalid email or password
+          content:
+            application/json:
+              example:
+                success: false
+                message: Invalid email or password
