@@ -1,0 +1,15 @@
+_test_/home.test.tsx
+  h_c33f5cf6d23190 6-7,38,51-53
+  h_c33f5cf6d23190 2-5,8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "30a69122fb3665bc145a8e8cf602ef3d5a71e8b2",
+  "prompts": {},
+  "humans": {
+    "h_c33f5cf6d23190": {
+      "author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  }
+}
