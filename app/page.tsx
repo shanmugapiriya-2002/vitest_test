@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import styles from "./page.module.css";
 import { useState } from "react";
+import MswProvider from "../mock/msw-provider";
 
 export default function Home() {
   const router = useRouter();
@@ -83,46 +84,49 @@ export default function Home() {
   }
 
   return (
-    <main className={styles.container}>
-      <div className={styles.loginCard}>
-        <h1>Welcome Back!</h1>
-        <p className={styles.subtitle}>Please login to your account</p>
+    <>
+      <MswProvider />
+      <main className={styles.container}>
+        <div className={styles.loginCard}>
+          <h1>Welcome Back!</h1>
+          <p className={styles.subtitle}>Please login to your account</p>
 
-        <form className={styles.form}>
-          <div className={styles.inputGroup}>
-            <label htmlFor="email">Email Address</label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="Enter your email"
-              required
-            />
-          </div>
+          <form className={styles.form}>
+            <div className={styles.inputGroup}>
+              <label htmlFor="email">Email Address</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
 
-          <div className={styles.inputGroup}>
-            <label htmlFor="password">Password</label>
-            <input
-              type="password"
-              id="password"
-              name="password"
-              placeholder="Enter your password"
-              required
-            />
-          </div>
+            <div className={styles.inputGroup}>
+              <label htmlFor="password">Password</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                required
+              />
+            </div>
 
-          <button
-            type="submit"
-            className={styles.loginButton}
-            disabled={loading}
-            onClick={handleLogin}
-          >
-            {loading ? "Logging in..." : "Login"}
-          </button>
+            <button
+              type="submit"
+              className={styles.loginButton}
+              disabled={loading}
+              onClick={handleLogin}
+            >
+              {loading ? "Logging in..." : "Login"}
+            </button>
 
-          {message && <p>{message}</p>}
-        </form>
-      </div>
-    </main>
+            {message && <p>{message}</p>}
+          </form>
+        </div>
+      </main>
+    </>
   );
 }

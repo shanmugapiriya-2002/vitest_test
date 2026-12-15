@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
+
 import {
   render,
   screen,
@@ -22,6 +23,7 @@ vi.mock("next/navigation", () => ({
 afterEach(() => {
   cleanup();
   mockPush.mockClear();
+  vi.unstubAllGlobals();
 });
 
 describe("Login Page Tests", () => {
