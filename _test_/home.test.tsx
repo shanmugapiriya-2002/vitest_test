@@ -1,5 +1,11 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
-import { render, screen, fireEvent, cleanup } from "@testing-library/react";
+import {
+  render,
+  screen,
+  fireEvent,
+  cleanup,
+  waitFor,
+} from "@testing-library/react";
 
 import Home from "../app/page";
 
@@ -29,7 +35,7 @@ describe("Login Page Tests", () => {
     ).toBeDefined();
   });
 
-  it("should navigate to Dashboard after Login", () => {
+  it("should navigate to Dashboard after Login", async () => {
     render(<Home />);
 
     fireEvent.change(screen.getByLabelText("Email Address"), {
@@ -42,6 +48,8 @@ describe("Login Page Tests", () => {
 
     fireEvent.click(screen.getByRole("button", { name: "Login" }));
 
-    expect(mockPush).toHaveBeenCalledWith("/dashboard");
+    await waitFor(() => {
+      expect(mockPush).toHaveBeenCalledWith("/dashboard");
+    });
   });
 });
