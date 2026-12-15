@@ -7,9 +7,6 @@ export const handlers = [
       password: string;
     };
 
-    console.log("Login Email:", body.email);
-    console.log("Login Password:", body.password);
-
     return HttpResponse.json({
       success: true,
       message: "Login successful",

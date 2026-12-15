@@ -6,7 +6,7 @@ on:
 
 jobs:
   test:
-    name: Run Vitest
+    name: Run Vitest and Semgrep
     runs-on: ubuntu-latest
 
     steps:
@@ -24,14 +24,6 @@ jobs:
 
       - name: Run Vitest
         run: npm run test -- --run
-
-  semgrep:
-    name: Run Semgrep
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
 
       - name: Run Semgrep
         uses: semgrep/semgrep-action@v1
