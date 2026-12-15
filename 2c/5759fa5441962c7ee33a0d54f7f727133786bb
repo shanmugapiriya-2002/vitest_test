@@ -1,0 +1,40 @@
+app/page.tsx
+  h_c33f5cf6d23190 6,87-89,130
+  h_c33f5cf6d23190 90-129
+mock/server.ts
+  h_c33f5cf6d23190 1-4
+mock/msw-worker.tsx
+  h_c33f5cf6d23190 1-12
+_test_/home.test.tsx
+  h_c33f5cf6d23190 2,26
+next.config.ts
+  h_c33f5cf6d23190 9,17-19
+  h_c33f5cf6d23190 20-21
+vitest.config.mts
+  h_c33f5cf6d23190 11
+mock/msw-provider.tsx
+  h_c33f5cf6d23190 1-11
+mock/handlers.ts
+  h_c33f5cf6d23190 1-19
+mock/browser.ts
+  h_c33f5cf6d23190 1-16
+vitest.setup.ts
+  h_c33f5cf6d23190 1-16
+package-lock.json
+  h_c33f5cf6d23190 27,1286-1373,1488-1512,1932-1941,2994-3003,3039-3045,3076-3085,4461-4470,4556-4569,5621-5637,5655-5664,5933-5945,6200-6210,6631-6637,7668-7886,8290-8296,8921-8927,9104-9110,9322-9334,9721-9733,9963-9978,10180-10189
+package.json
+  h_c33f5cf6d23190 30,35-39,41
+public/mockServiceWorker.js
+  h_c33f5cf6d23190 1-694
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "2c5759fa5441962c7ee33a0d54f7f727133786bb",
+  "prompts": {},
+  "humans": {
+    "h_c33f5cf6d23190": {
+      "author": "shanmugapiriya-2002 <shanmugapiriya@krylox.ai>"
+    }
+  }
+}
